@@ -15,3 +15,13 @@ KLayout 0.25 with end-user installation using Packages, legacy SiEPIC-EBeam-PDK 
 KLayout 0.25 with end-user installation using Packages, Brett's restructuring, separated Tools & PDKs
 * SiEPIC EBeam PDK: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/v0.3.0
 * SiEPIC Tools: https://github.com/lukasc-ubc/SiEPIC-Tools
+
+# GitHub for v0.3.x:
+Rather than installing using Packages (which makes it read-only), download the files using GitHub Desktop, and create symbolic links to the appropriate folders:
+* Install GitHub desktop; log-in with your user account; Clone repository SiEPIC-EBeam-Tools & SiEPIC-EBeam-Tools
+* Select the branch: v0.3.x
+* Identify the folders for: a) the GitHub files (source) and b) KLayout config folder (destination). 
+* Create symbolic links. On Windows, run command (as administrator): "mklink /d destination source".  On Linux/OSX: "ln -s"
+  * mklink /d C:\Users\lukasc2\KLayout\tech\EBeam C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
+  * mklink /d C:\Users\lukasc2\KLayout\pymacros\SiEPIC-Tools C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros
+  * mklink /d C:\Users\lukasc2\KLayout\icons C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\icons
