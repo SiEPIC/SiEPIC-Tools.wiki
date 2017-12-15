@@ -14,7 +14,7 @@ KLayout 0.25 with end-user installation using Packages, legacy SiEPIC-EBeam-PDK 
 ## v0.3.x
 KLayout 0.25 with end-user installation using Packages, Brett's restructuring, separated Tools & PDKs
 * SiEPIC EBeam PDK: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/v0.3.0
-* SiEPIC Tools: https://github.com/lukasc-ubc/SiEPIC-Tools
+* SiEPIC Tools: https://github.com/lukasc-ubc/SiEPIC-Tools ("development" branch)
 
 # GitHub for v0.3.x:
 Rather than installing using Packages (which makes it read-only), download the files using GitHub Desktop, and create symbolic links to the appropriate folders:
