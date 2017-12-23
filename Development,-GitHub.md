@@ -22,8 +22,8 @@ Rather than installing using Packages (which makes it read-only), download the f
 * Select the branch for EBeam: v0.3.x, and for Tools: master.
 * Identify the folders for: a) the GitHub files (source) and b) KLayout config folder (destination). 
 * Create symbolic links. 
- * On Windows, run "command" (right-click, as administrator): "mklink /d destination source", example:
-   * mklink /d C:\Users\lukasc2\KLayout\pymacros\SiEPIC-Tools C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros
+  * On Windows, run "command" (right-click, as administrator): "mklink /d destination source", example:
+      * mklink /d C:\Users\lukasc2\KLayout\pymacros\SiEPIC-Tools C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros
    * mklink /d C:\Users\lukasc2\KLayout\icons C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\icons
    * mklink /d C:\Users\lukasc2\KLayout\python\SiEPIC C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\SiEPIC
    * mklink /d C:\Users\lukasc2\KLayout\tech\EBeam C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
