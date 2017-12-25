@@ -41,8 +41,12 @@ Examples of scripted layout implementation.
 - Check if all components in the present layout have associated Compact Models in Lumerical INTERCONNECT. Do this before running a simulation.
 
 ## Circuit Simulation: Lumerical Interconnect
+- Export the present layout as a netlist, and simulate the circuit. Requires a Laser and detector to be included in the layout.
 ## Circuit Simulation: Lumerical Interconnect, Monte Carlo
+- Same as above, except perform several simulations, taking into account the correlations due to the layout
 ## Circuit Simulation: Lumerical Interconnect, Update Netlist
-## Component: show Conmpact Model in Lumerical Interconnect
+- Repeat a simulation after you change the parameters
+## Component: show Compact Model in Lumerical Interconnect
+- Perform a simulation for the selected component. User chooses which pin to inject light into, and INTERCONNECT will plot the component response versus wavelength for all the ports.
 
 
