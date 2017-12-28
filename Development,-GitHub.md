@@ -28,6 +28,8 @@ Rather than installing using Packages (which makes it read-only), download the f
     * mklink /d C:\Users\lukasc2\KLayout\python\SiEPIC C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\SiEPIC
     * mklink /d C:\Users\lukasc2\KLayout\tech\EBeam C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
     * mklink /d C:\Users\lukasc2\KLayout\tech\GSiP C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\GSiP 
+    * mklink /d C:\Users\lukasc2\KLayout\python\requests C:\Users\
+lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\requests
   * On Linux or OSX, in terminal, use: "ln -s", example:
     * ln -s $HOME/Documents/GitHub/SiEPIC_EBeam_PDK/klayout_dot_config/tech/EBeam $HOME/.klayout/tech/EBeam
 
