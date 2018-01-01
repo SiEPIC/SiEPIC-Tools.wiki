@@ -81,4 +81,6 @@ Run simulation
 
 Plot data together
 
+[![Tools measurement versus simulation](https://img.youtube.com/vi/O8bccXufD90/0.jpg)](http://www.youtube.com/watch?v=O8bccXufD90 "SiEPIC-Tools measurement versus simulation")
+
 <http://www.youtube.com/watch?v=O8bccXufD90>
