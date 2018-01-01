@@ -49,4 +49,36 @@ Examples of scripted layout implementation.
 ## Component: show Compact Model in Lumerical Interconnect
 - Perform a simulation for the selected component. User chooses which pin to inject light into, and INTERCONNECT will plot the component response versus wavelength for all the ports.
 
+# Measurement Data
 
+## Fetch measurement data from GitHub
+
+Load measurement data from GitHub, save to disk, and plot
+
+Identify opt_in circuit, using one of:
+ - selected opt_in Text objects
+ - GUI
+    - All - first option
+    - Individual - selected
+
+Query GitHub to find measurement data for opt_in label(s)
+
+Get data, one of:
+ - All
+ - Individual
+
+
+## Measurement vs Simulation, from opt_in label
+
+Identify opt_in labels, and find the circuit(s) , using one of:
+ - selected opt_in Text objects
+ - GUI
+    - All - first option
+    - Individual - selected
+
+Fetch measurement data from GitHub
+Run simulation
+
+Plot data together
+
+<http://www.youtube.com/watch?v=O8bccXufD90>
