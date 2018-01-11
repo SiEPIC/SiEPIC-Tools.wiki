@@ -1,20 +1,16 @@
 # Overview of various repositories:
 
+## "master" branch and releases "v0.3.x"
+KLayout 0.25 with end-user installation using Packages, major restructuring of the scripts including separated Tools & PDKs
+* SiEPIC EBeam PDK: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK ("master" branch)
+* SiEPIC Tools: https://github.com/lukasc-ubc/SiEPIC-Tools ("master" branch)
+
+### Installation:
+In KLayout 0.25, Tools | Manage Packages, wait for it to load, then select SiEPIC-EBeam-PDK and install it. This will install dependancies including SiEPIC-Tools and extra libraries that don't come pre-installed in Windows (e.g., numpy).
 
 ## v0.1.x
 KLayout 0.24 and older with manual end-user installation, legacy SiEPIC-EBeam-PDK with tools included
-* SiEPIC EBeam PDK (master for now): https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK
-* later create a branch, e.g., v0.1.10
-
-## v0.2.x
-KLayout 0.25 with end-user installation using Packages, legacy SiEPIC-EBeam-PDK with tools included
-* SiEPIC EBeam PDK: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/v0.2.0
-* development plan: only bug fixes; end of life: once the OSX of KLayout 0.25 is available, e.g, Feb 2018.
-
-## v0.3.x
-KLayout 0.25 with end-user installation using Packages, Brett's restructuring, separated Tools & PDKs
-* SiEPIC EBeam PDK: https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/tree/v0.3.0
-* SiEPIC Tools: https://github.com/lukasc-ubc/SiEPIC-Tools ("master" branch)
+* SiEPIC EBeam PDK (master for now): https://github.com/lukasc-ubc/SiEPIC_EBeam_PDKtree/v0.2.0
 
 # GitHub for v0.3.x:
 Rather than installing using Packages (which makes it read-only), download the files using GitHub Desktop, and create symbolic links to the appropriate folders:
