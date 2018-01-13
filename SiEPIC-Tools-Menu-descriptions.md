@@ -49,6 +49,16 @@ Examples of scripted layout implementation.
 ## Component: show Compact Model in Lumerical Interconnect
 - Perform a simulation for the selected component. User chooses which pin to inject light into, and INTERCONNECT will plot the component response versus wavelength for all the ports.
 
+## Component: component FDTD simulations for S-Parameters, create Compact Model
+- reads the file FDTD.xml to configure the fabrication process and simulation parameters: one for each technology.
+- auto export the layout (as polygons) for the selected device.
+- configure FDTD using Component and Pin information; FDTD Ports with correct direction, polarization (single mode, or simulate for multiple modes).
+- run single simulation using from selection: user can verify it is working
+- perform convergence testing on Z-span
+- run sparam simulation, save dat file
+- create an INTC element, import S-param data, create an SVG icon from polygon, save the element into the Custom CML
+
+
 # Measurement Data
 
 ## Fetch measurement data from GitHub
