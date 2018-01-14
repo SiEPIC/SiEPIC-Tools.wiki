@@ -22,6 +22,7 @@ Rather than installing using Packages (which makes it read-only), download the f
     * mklink /d C:\Users\lukasc2\KLayout\pymacros\SiEPIC-Tools C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros\SiEPIC-Tools
     * mklink /d C:\Users\lukasc2\KLayout\icons C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\icons
     * mklink /d C:\Users\lukasc2\KLayout\python\SiEPIC C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\SiEPIC
+    * mklink /d C:\Users\lukasc2\KLayout\python\svgwrite C:\users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\svgwrite
     * mklink /d C:\Users\lukasc2\KLayout\tech\EBeam C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
     * mklink /d C:\Users\lukasc2\KLayout\tech\GSiP C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\GSiP 
     * mklink /d C:\Users\lukasc2\KLayout\python\requests C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\requests
