@@ -19,18 +19,18 @@ Rather than installing using Packages (which makes it read-only), download the f
 * Identify the folders for: a) the GitHub files (source) and b) KLayout config folder (destination). 
 * Create symbolic links. 
   * On Windows, run "command" (right-click, as administrator): "mklink /d destination source", example:
-    * mklink /d C:\Users\lukasc2\KLayout\pymacros\SiEPIC-Tools C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros\SiEPIC-Tools
-    * mklink /d C:\Users\lukasc2\KLayout\icons C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\icons
-    * mklink /d C:\Users\lukasc2\KLayout\python\SiEPIC C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\SiEPIC
-    * mklink /d C:\Users\lukasc2\KLayout\python\svgwrite C:\users\lukasc2\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\svgwrite
-    * mklink /d C:\Users\lukasc2\KLayout\tech\EBeam C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
-    * mklink /d C:\Users\lukasc2\KLayout\tech\GSiP C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\GSiP 
-    * mklink /d C:\Users\lukasc2\KLayout\python\requests C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\requests
-    * mklink /d C:\Users\lukasc2\KLayout\python\certifi C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\certifi
-    * mklink /d C:\Users\lukasc2\KLayout\python\chardet C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\chardet
-    * mklink /d C:\Users\lukasc2\KLayout\python\idna C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\idna
-    * mklink /d C:\Users\lukasc2\KLayout\python\numpy C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\numpy
-    * mklink /d C:\Users\lukasc2\KLayout\python\urllib3 C:\Users\lukasc2\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\urllib3
+    * mklink /d C:\Users\%username%\KLayout\pymacros\SiEPIC-Tools C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\pymacros\SiEPIC-Tools
+    * mklink /d C:\Users\%username%\KLayout\icons C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\icons
+    * mklink /d C:\Users\%username%\KLayout\python\SiEPIC C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\SiEPIC
+    * mklink /d C:\Users\%username%\KLayout\python\svgwrite C:\users\%username%\Documents\GitHub\SiEPIC-Tools\klayout_dot_config\python\svgwrite
+    * mklink /d C:\Users\%username%\KLayout\tech\EBeam C:\Users\%username%\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\EBeam 
+    * mklink /d C:\Users\%username%\KLayout\tech\GSiP C:\Users\lukasc2\Documents\GitHub\SiEPIC_EBeam_PDK\klayout_dot_config\tech\GSiP 
+    * mklink /d C:\Users\%username%\KLayout\python\requests C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\requests
+    * mklink /d C:\Users\%username%\KLayout\python\certifi C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\certifi
+    * mklink /d C:\Users\%username%\KLayout\python\chardet C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\chardet
+    * mklink /d C:\Users\%username%\KLayout\python\idna C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\idna
+    * mklink /d C:\Users\%username%\KLayout\python\numpy C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\numpy
+    * mklink /d C:\Users\%username%\KLayout\python\urllib3 C:\Users\%username%\Documents\GitHub\SiEPIC-Tools\Windows_Python_packages_for_KLayout\python\urllib3
   * On Linux or OSX, in terminal, use: "ln -s", example:
     * ln -s $HOME/Documents/GitHub/SiEPIC_EBeam_PDK/klayout_dot_config/tech/EBeam $HOME/.klayout/tech/EBeam
 
