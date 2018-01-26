@@ -1,14 +1,14 @@
 ## Welcome to the SiEPIC-Tools wiki!
 
 For Users:
-* [About SiEPIC-Tools - todo]()
-* [Installation Instructions](Installation.md)
-* [SiEPIC-Tools menu descriptions](SiEPIC-Tools-Menu-descriptions.md)
-* [KLayout and SiEPIC-Tools hotkeys](KLayout-SiEPIC-Tools-hotkeys.md)
-* [Mentor Calibre DRC](Calibre-in-KLayout.md)
-* [GSiP Technology and Process Design Kit - todo]()
+* [[About SiEPIC-Tools - todo|[todo]]
+* [[Installation Instructions|Installation]]
+* [[SiEPIC-Tools menu descriptions|SiEPIC-Tools-Menu-descriptions]]
+* [[KLayout and SiEPIC-Tools hotkeys|KLayout-SiEPIC-Tools-hotkeys]]
+* [[Mentor Calibre DRC|Calibre-in-KLayout]]
+* [[GSiP Technology and Process Design Kit - todo|todo]]
 
 For Developers:
-* [Contributing](Contributing.md)
+* [[Contributing|Contributing.md]]
 
 
