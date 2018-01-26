@@ -1,7 +1,7 @@
 
 This document describes how to run Mentor Calibre from KLayout.
 
-Required: ssh installed on the system.  [[Windows only] Install Cygwin to get ssh tools installed](SSH_Windows.md)
+Required: ssh installed on the system.  [[Windows only: Install Cygwin to get ssh tools installed|SSH_Windows]].
 
 
 # Part I: Passwordless Login Procedure 
