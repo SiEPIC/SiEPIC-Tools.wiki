@@ -1,3 +1,40 @@
+# SiEPIC-Tools – Installation Instructions
+
+## Using the KLayout 0.25 Package Manager
+
+The Tools are distributed using KLayout's Package Manager.
+
+#### Install KLayout version 0.25 or greater
+
+* http://www.klayout.de/build.html (Windows, Linux)
+	
+There is a beta version of 0.25.1 (minor bug fixes from 0.25):
+	
+  * [OSX High Sierra](https://www.dropbox.com/s/yml811tqclhx7a7/klayout-0.25.1-macOS-HighSierra-1-Qt593mp.dmg?dl=1)
+		
+  * [OSX Yosemite](https://www.dropbox.com/s/ee6qm3f0bn5ub7o/klayout-0.25.1-MacOSX-Yosemite-1-Qt593mp.dmg?dl=1)
+
+  * [Windows 64 bit](https://drive.google.com/open?id=1o7e7MA6AoLjTDAMLN7m7H4GFBhGnwX-r)
+	
+  * [Windows 64 bit (rar)](https://drive.google.com/file/d/1cwCm0PT25uiLvorI7-nufvDfOhuRHZvh/view?usp=sharing)
+	
+	
+#### Open KLayout, then menu item Tools | Manage Packages
+
+* Install the **'siepic_tools'** package
+
+* Restart KLayout
+
+* You should see a new menu item, "SiEPIC" with the version number
+
+* Check back periodically in the Package Manager for updates
+
+
+----------
+----------
+----------
+
+
 # Overview of various repositories:
 
 ## "master" branch and releases "v0.3.x"
@@ -34,6 +71,3 @@ Rather than installing using Packages (which makes it read-only), download the f
   * On Linux or OSX, in terminal, use: "ln -s", example:
     * ln -s $HOME/Documents/GitHub/SiEPIC_EBeam_PDK/klayout_dot_config/tech/EBeam $HOME/.klayout/tech/EBeam
 
-# GSiP
-* Temporarily (?) in SiEPIC-EBeam-PDK v0.3.0, so that we can test multiple PDKs without having to sync multiple repositories.
-* Move to Tools, so that it is installed by default for people who download Tools.
