@@ -5,7 +5,7 @@ This document describes how to run Mentor Calibre from KLayout.
 Required: ssh installed on the system:
 
 * Linux, MacOS: already available 
-* Windows: Install [Cygwin to get ssh tools installed](../SSH_Windows), or
+* Windows: Install [Cygwin to get ssh tools installed](SSH_Windows), or
 * Windows 10 includes ssh, which needs to be turned on: Search for "developers" and select "for developers settings" and enable "developer mode". Then search for "Manage optional features", "Add a feature", then find "openSSH Client". Test that "ssh" and "scp" are functional in the command prompt.
 
 
