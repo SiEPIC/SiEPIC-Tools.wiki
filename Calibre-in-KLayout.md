@@ -52,7 +52,6 @@ on Linux or OSX:
 **4.** Save and close. ssh can now find the configuration with the name “drc” for Calibre.
 
 **5.**	Execute the following commands, **replacing “user@ip” with the username and IP of the Calibre server**
-(refer to [creating a CMC server for Calibre verfication section](CMC_VCAD.md))
 
     cat id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
 
