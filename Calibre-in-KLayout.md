@@ -73,26 +73,27 @@ Requirement:
 
 ## Configuration file: CALIBRE.xml
 
-Each technology will require a configuration file, as follows:
+Each technology will require a configuration file, with an example as follows:
 
-* remote_calibre_script: e.g., /CMC/scripts/mentor.calibre.2013.2_18.13.csh
+    <?xml version="1.0" encoding="utf-8"?>
+    <Calibre>
+            <remote_calibre_script>/CMC/scripts/mentor.calibre.2013.2_18.13.csh</remote_calibre_script>
+      <remote_pdk_location>/CMC/kits/SiEPIC_IME_Active.2017.09/SiEPIC_IME_PDK</remote_pdk_location>
+<remote_calibre_rule_deck_main_file>calibre_rule_decks/CMC_SiEPIC_IMESP.drc.cal</remote_calibre_rule_deck_main_file>
+      <remote_additional_commands>setenv SIEPIC_IME_PDK /CMC/kits/SiEPIC_IME_Active.2017.09/SiEPIC_IME_PDK</remote_additional_commands>
+    </Calibre>
 
-	* This configures the Calibre tool paths and license
+Where the above variables are:
+
+* remote_calibre_script: This configures the Calibre tool paths and license.
+
+* remote_pdk_location: location of the PDK on the server
+
+* remote_calibre_rule_deck_main_file:  rules file, relative to "remote_pdk_location"
+
+* remote_additional_commands: additional environment variables that may be required for the rule file
 	
 
-* remote_pdk_location: e.g., /CMC/kits/SiEPIC_IME_Active.2017.09/SiEPIC_IME_PDK
-
-	* location of the PDK on the server
-
-* remote_calibre_rule_deck_main_file: e.g., calibre_rule_decks/CMC_SiEPIC_IMESP.drc.cal
-
-	* rules file, relative to "remote_pdk_location"
-
-* remote_additional_commands: e.g., setenv SIEPIC_IME_PDK /CMC/kits/SiEPIC_IME_Active.2017.09/SiEPIC_IME_PDK
-
-	* additional environment variables that may be required for the rule file
-	
-	
 ## Running Calibre
 
 * Create a GDS layout, including floorplan layer and components
