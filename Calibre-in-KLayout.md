@@ -1,10 +1,17 @@
 
+
 This document describes how to run Mentor Calibre from KLayout.
 
-Required: ssh installed on the system.  [[Windows only: Install Cygwin to get ssh tools installed|SSH_Windows]].
+Required: ssh installed on the system:
+
+* Linux, MacOS: already available 
+* Windows: Install [Cygwin to get ssh tools installed](../SSH_Windows), or
+* Windows 10 includes ssh, which needs to be turned on: Search for "developers" and select "for developers settings" and enable "developer mode". Then search for "Manage optional features", "Add a feature", then find "openSSH Client". Test that "ssh" and "scp" are functional in the command prompt.
 
 
-# Part I: Passwordless Login Procedure 
+# Passwordless Login Procedure 
+
+## Generate a secure key
 
 **1.** Open the command terminal (cmd)
 
@@ -14,55 +21,51 @@ Required: ssh installed on the system.  [[Windows only: Install Cygwin to get ss
 
 Hit enter three times, so the default name is used and no password is created.
 
-**3.** Then enter
+
+
+
+## Creating a Config File for KLayout
+
+**1.** Open the command terminal as administrator and execute the following command
 
 on Windows: 
 
-    cd C:%HOMEPATH% 
-    mkdir .ssh
-    cd .ssh 
+    cd C:%HOMEPATH%\.ssh
+    touch config
+    notepad config
+
 
 on Linux or OSX:
 
     cd ~/.ssh
+    nano config
 
-**4.**	Execute the following commands, **replacing “user@ip” with the username and IP of the Calibre server**
-
-> cat id_rsa.pub | ssh user@ip "cat >> ~/.ssh/authorized_keys"
-
-**5.** You will have to enter a password this time
-
-**6.** Close the shell, passwordless login should now be working!
-
-# Part II: Creating a Config File for KLayout
-
-**1.** Open the command terminal as administrator and execute the following command
-
-    touch C:%HOMEPATH%\\.ssh\\config
-
-
-**2.**	Navigate to the above directory, open the generated config file above with any text editor.
-
-**3.**  Enter the following configurations in the opened blank config file:
+**2.**  Enter the following configurations in the opened blank config file:
 
     Host          drc
-    Hostname      **HOSTNAME**
-    Port          22
-    IdentityFile  C:\Users\\**LOCAL_USERNAME**\\.ssh\id_rsa
-    User          **USERNAME_onSERVER**
+    Hostname      HOSTNAME
+    Port          PORT
+    User          USERNAME_on_SERVER
 
-**4.** Make sure to replace the **HOSTNAME**, **LOCAL_USERNAME**, and the ** USERNAME_on_SERVER ** fields in the above file with the appropriate hostname and user.
+**3.** Make sure to replace the **HOSTNAME**, **USERNAME_on_SERVER**, and **PORT** fields in the above file with the appropriate hostname and user.
 
-**5.** Save and close. KLayout can now find the configuration with the name “drc” for Calibre!
+**4.** Save and close. ssh can now find the configuration with the name “drc” for Calibre.
 
-**6.** Verify it works in the terminal:
+**5.**	Execute the following commands, **replacing “user@ip” with the username and IP of the Calibre server**
+(refer to [creating a CMC server for Calibre verfication section](CMC_VCAD.md))
+
+    cat id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
+
+**6.** You will have to enter a password
+
+**7.** Close the shell, passwordless login should now be working.  Verify it works in the terminal:
 
     ssh drc
 
 This should get you logged in to the remote machine immediately, without asking for a password.
 
 
-# Part III: Running Calibre from KLayout
+# Running Calibre from KLayout
 
 Requirement: 
 
@@ -97,4 +100,3 @@ Each technology will require a configuration file, as follows:
 * ensure that the correct technology is active
 * Hotkey "c", or menu SiEPIC | Verification | Remote Calibre DRC
 * if working, the errors will be displayed in a dialog.
-
