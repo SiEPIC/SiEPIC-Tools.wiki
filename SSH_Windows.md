@@ -53,7 +53,7 @@ Windows does not come with many of the command line tools available to Linux and
 ![](img/calibre_10.png)
 
 **11.**	Hit “New” and enter the path 
-> C:/cygwin64/bin
+    C:/cygwin64/bin
 
 ![](img/calibre_11.png)
 
@@ -64,7 +64,7 @@ Windows does not come with many of the command line tools available to Linux and
 ![](img/calibre_12.png)
 
 **14.** Type in the following command and hit enter. This creates a softlink between your windows home folder and Cygwin (replace cygwin64 with cygwin if on a 32-bit system):
-> mklink /d C:\cygwin64\home\%USERNAME% C:\%HOMEPATH%
+    mklink /d C:\cygwin64\home\%USERNAME% C:\%HOMEPATH%
 
 **15.** Close the shell. You now have (most) regular Linux commands in Windows! (e.g. ls, cat, ssh, scp, etc.), just make sure the run the command window as administrator.
 
