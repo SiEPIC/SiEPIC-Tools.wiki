@@ -31,29 +31,28 @@ Design for Manufacturing (DFM) checking can be performed using Mentor Calibre, r
 
 Functional verification is implemented in SiEPIC-Tools and includes:
 
-* Waveguide checking
+* **Waveguide checking**
 
   * Waveguide path: Only 2 points allowed in a path. Convert to a Waveguide if necessary.
   * Radius: Not enough space to accommodate the desired bend radius for the waveguide.
   * Bend points: Waveguide bend should have a sufficient number of points per circle.
   * Manhattan: The first and last waveguide segment need to be Manhattan (vertical or horizontal) so that they can connect to device pins.
 
-* Component checking
-  * Flattened component: SiEPIC-Tools Verification, Netlist extraction, and Simulation only functions on hierarchical layouts, and not on flattened layouts.  https://github.com/lukasc-ubc/SiEPIC-Tools/issues/37
+* **Component checking**
+  * Flattened component: SiEPIC-Tools Verification, Netlist extraction, and Simulation only functions on hierarchical layouts, and not on flattened layouts.  
   * Overlapping component: defined as overlapping DevRec layers; touching is ok.
 
-* Connectivity checking
-  * Disconnected pin
-  * Mismatched pin widths
+* **Connectivity checking**
+  * Disconnected pin: all component pins should be connected to other components or waveguides. Connectivity must be perfect, with the pins facing each other with the same angle (180 degrees), and with the same position (accurate to the user database unit). 
+  * Mismatched pin widths: the waveguides need to be the same dimension (width) and type (e.g., strip versus rib)
 
-* Simulation checking
+* **Simulation checking**
   * Missing compact model: Compact model are required for all components to perform simulations. Possible reasons: 1) Please run SiEPIC | Simulation | Setup Lumerical INTERCONNECT and CML, to make sure that the Compact Model Library is installed in INTERCONNECT, and that KLayout has a list of all component models. 2) the library does not have a compact model for this component.
 
-* Design for Test checking
-These parameters are specified in the DFT.xml file, specific to each technology. [DFT.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml) and [DFT.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/DFT.xml)
-  * opt_in label: Automated test opt_in labels are required for measurements.
-  * opt_in label: Automated test opt_in labels should be unique.
-  * opt_in label: Automated test opt_in labels must be placed near the tip of the grating coupler, namely near the (0,0) point of the cell.
+* **Design for Test checking**: These parameters are specified in the DFT.xml file, specific to each technology. [DFT.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml) and [DFT.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/DFT.xml)
+  * opt_in label required: Automated test opt_in labels are required for measurements.
+  * opt_in label uniqueness: Automated test opt_in labels should be unique.
+  * opt_in label location: Automated test opt_in labels must be placed near the tip of the grating coupler, namely near the (0,0) point of the cell.
   * Grating Coupler pitch: Grating couplers must be on a X micron pitch, vertically arranged.  X is specific to the technology, and is 127 microns for the edX course with EBeam fabrication.
   * Grating coupler orientation: The grating coupler is not oriented (rotated) the correct way for automated testing. In the edX course with EBeam fabrication, we use 0 degrees (tip pointing to the right) for the ebeam_gc_te1550 and 180 degrees (tip pointing to the left) for the ebeam_gc_tm1550.
   * Fibre array configuration: Circuit must be connected such that there is at most X Grating Couplers above the opt_in label (laser injection port) and at most Y Grating Couplers below the opt_in label. X=1 and Y=2 for the edX course with EBeam fabrication
