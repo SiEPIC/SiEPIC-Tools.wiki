@@ -127,15 +127,31 @@ The steps are:
 - the function returns the nets and components datasets
 
 
+### SiEPIC.extend: get_LumericalINTERCONNECT_analyzers_from_opt_in()
+
+Automated testing of silicon photonic chips is performed using automated probe stations (e.g., www.mapleleafphotonics.com).  Design for Test (DFT) rules are used to both verify that the circuit is testable with the probe station, as well as to perform simulations similar to how experiments are performed.  An example DFT file is included in the EBeam PDK, as [DFT.xml](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml)
+
+We use "opt_in" text labels on the layout to indicate where the laser input should be applied. The opt_in labels are unique to each circuit, include experimental parameters (polarization, wavelength), and optionally circuit parameters.  These are found using the SiEPIC.scripts.user_select_opt_in() function, which returns one opt_in label for one simulation.
+
+For simulations, we need to identify the laser input into the circuit, and the outputs which are connected to detectors. Lumerical INTERCONNECT has an instrument, Optical Vector Network Analyzer (ONA), which includes both.
+
+The most important input to this function is the list of components.
+
+This function does the following:
+
+- using the DFT rules, checks that there is a grating coupler close enough to the opt_in label; find the closest one; this will be used to connect to the laser.
+- using the DFT rules for the fibre array, find all the other grating couplers that are under the array, which will be connected to the detectors; make sure the grating couplers are exactly placed as per the DFT rules. Sort the detectors in order from top to bottom along the grating coupler array.
+- configure the laser wavelength span and resolution based on the DFT experimental specifications.
+- determine which polarization is used (TE or TM), from the opt_in label
+- return the Nets which are to be connected to the laser and the detectors, and simulation parameters
 
 
 
 
-- loop through all components
-  - do a nested loop through all other components
 
-Optical_waveguide to find overlaps
-  # and save results in components
+
+### SiEPIC.scripts.user_select_opt_in()
+
 
 
     
