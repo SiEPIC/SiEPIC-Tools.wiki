@@ -77,7 +77,7 @@ Important component defs:
 
 ## Functions
 
-### SiEPIC.extend.find_pins()
+### SiEPIC.extend: cell.find_pins()
 
 This function finds the pins within a cell. It can be a cell containing many components, or the cell for a single component.  Steps include:
 
@@ -88,6 +88,25 @@ This function finds the pins within a cell. It can be a cell containing many com
   - if box, and if containing a pin name, then add to the pins dataset. Include the pin box (location), pin type (ELECTRICAL), and the pin name.
 - iterate through all the FbrTgt shapes in the cell, then add to the pins dataset. Include the pin polygon (location), pin type (OPTICALIO), and the pin name.
 
+### SiEPIC.extend: cell.find_components()
+
+This function traverses the cell's hierarchy and finds all the components; returns a list of components (class Component).  It uses the DevRec layer shapes to identify the component.  The assumption is that there is only DevRec shape per component.
+  
+The steps include:
+
+- find all the DevRec shapes; DevRec must be either a Box or a Polygon
+- identify the component it belongs to; record the info as a Component. For each component instance, 
+  - find all Text shapes on the DevRec layer; these are used to pass parameters from the layout to the simulation:
+    - `Lumerical_INTERCONNECT_library=xxx`: the name of the compact model library is xxx
+    - `Lumerical_INTERCONNECT_component=xxx` or `Component=xxx`: the name of the component's compact model is xxx
+    - `Component_ID=xxx`: [optional] a unique value used to differentiate several same components in a layout so they can be found / cross-referenced in the schematic. For example, in a layout with multiple ring resonators, each ring can have a unique number, which will be the same on both layout and schematic.
+    - `Spice_param:xxx`: parameters that are passed to the circuit simulator, e.g., `Spice_param:wg_length=227.275u wg_width=0.500u points="[[165.351,-46.482],[165.351,-63.333],[112.558,-63.333]]" radius=5.0`
+
+  - Find all the pins for the component, save in each component
+    - sort them alphabetically by their pin name
+    - record both their relative position within the component, as well as the absolute position on the layout
+
+  
 
 
     
