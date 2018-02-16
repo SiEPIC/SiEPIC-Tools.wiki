@@ -160,10 +160,25 @@ It uses SiEPIC.utils.find_automated_measurement_labels() to find all the labels 
 This function searches the layout for all text labels containing the string "opt_in". It then parses the strings to extract the (x,y) location, and all label parameters.  It returns a dictionary containing the entire 'opt_in' string, x and y coordinates, 'pol' for the polarization (TE or TM), 'wavelength' for the centre wavelength (e.g., 1550), a 'type' used to categorize the devices during automated measurements (e.g., alignment, device), a 'deviceID' and 'params' to uniquely describe the circuit under test.
 
 
+### SiEPIC.extend: cell.spice_netlist_export()
 
+This function generates a spice netlist file, using the netlist extraction and using the design for test opt_in label.
 
+example output: `ebeam_gc_te1550_6  ebeam_gc_te1550_detector1 N ebeam_gc_te1550 library="Design kits/ebeam"  lay_x=133.392E-6 lay_y=-105.0E-9 sch_x=3.579420791E0 sch_y=-2.817554E-3 `
 
+The steps are:
 
+- identify the nets, components and pins, using SiEPIC.extend: cell.identify_nets()
+- identify to which nets the laser and detectors should be connected, based on the selected opt_in label, using SiEPIC.extend: cell.get_LumericalINTERCONNECT_analyzers_from_opt_in()
+- trim the netlist, based on where the laser is connected; remove all components that are not part of the circuit attached to the grating coupler connected to the laser; using SiEPIC.scripts.trim_netlist()
+- determine a schematic scaling based on the layout (x,y) coordinates and the extent of the layout
+- write a Spice netlist file, as follows:
+  - find all the electrical pins, and create a DC source for each pin.
+  - find all the optical IO
+  - create a top subckt, which will be the "chip", including 
+    - the subckt has a definition of `.subckt chip_name electrical_IO_pins ... optical_IO_pins ...` 
+    - variables required for Monte Carlo (define variables even when not using MC simulations)
+    - make a list of all components, including their nets, library, and parameters; include location, flip, mirror and rotation
+  - add an Optical Network Analyzer to the main spice file, including the parameters found from the opt_in label and DFT rules; connect it to the subckt.
+- return the two spice files (main and subckt)
 
-
-    
