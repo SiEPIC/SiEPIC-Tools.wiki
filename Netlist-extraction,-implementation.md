@@ -107,6 +107,35 @@ The steps include:
     - record both their relative position within the component, as well as the absolute position on the layout
 
   
+### SiEPIC.extend: cell.identify_nets()
+
+This function is used to identify all the nets in the cell layout.  Note: Presently only optical netlist functionality is implemented. 
+
+The steps are:
+
+- create an empty dataset, nets, of class Net
+- find the components, using SiEPIC.extend: cell.find_components()
+- find the pins, using SiEPIC.extend: cell.find_pins(). Downselect to only the OPTICAL pin types.
+- Loop through all pairs components (c1, c2), by doing a nested for loop
+  - only look at touching components (to speed it up)
+  - Loop through all the pins (p1) in c1, and compare to all the other pins of the touching component (c2); find  overlapping pins (p2) in c2
+    - check that pins are facing each other, 180 degree
+    - check that the pin centres are perfectly overlapping (to avoid slight disconnections and to correctly account for the phase of waveguides and components for simulations)
+    - for matching pins, save the information in:
+       - Net class, nets: the two pins
+       - in each Pin, record the Net
+- the function returns the nets and components datasets
+
+
+
+
+
+
+- loop through all components
+  - do a nested loop through all other components
+
+Optical_waveguide to find overlaps
+  # and save results in components
 
 
     
