@@ -10,5 +10,8 @@ For Users:
 
 For Developers:
 * [[Contributing|Contributing.md]]
+* Implementation details:
+  * [[Netlist extraction|Implementation-of-Netlist-Extraction]]
+  * [[Circuit Simulations|Implementation-of-Circuit-Simulations]]
 
 
