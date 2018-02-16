@@ -146,11 +146,23 @@ This function does the following:
 - return the Nets which are to be connected to the laser and the detectors, and simulation parameters
 
 
-
-
-
-
 ### SiEPIC.scripts.user_select_opt_in()
+
+This function is to select one (or more) opt_in label(s) from the layout, via one of:
+ - GUI with drop-down menu from all labels in the layout, to select one label,
+ - User selection of a Text object in the layout before calling the function, or
+ - an argument to the function, opt_in_selection_text, array of opt_in labels (strings)
+
+It uses SiEPIC.utils.find_automated_measurement_labels() to find all the labels in the layout
+
+### SiEPIC.utils.find_automated_measurement_labels()
+
+This function searches the layout for all text labels containing the string "opt_in". It then parses the strings to extract the (x,y) location, and all label parameters.  It returns a dictionary containing the entire 'opt_in' string, x and y coordinates, 'pol' for the polarization (TE or TM), 'wavelength' for the centre wavelength (e.g., 1550), a 'type' used to categorize the devices during automated measurements (e.g., alignment, device), a 'deviceID' and 'params' to uniquely describe the circuit under test.
+
+
+
+
+
 
 
 
