@@ -20,8 +20,8 @@ The purposes of the DevRec and PinRec layers are to:
 
 2. Device Recognition layer – DevRec.  We need two shapes:
  * A Box or Polygon shape surrounding the component.  
- * A Text shape, providing a path to the Lumerical INTERCONNECT model library.  
- * A component name that matches the component name in the library; via a text label `Component=xxx` where xxx is the name of the element in the Compact Model Library. 
+ * A Text shape, providing a path to the Lumerical INTERCONNECT model library: `Lumerical_INTERCONNECT_library=xxx`, where xxx is the name of the Compact Model Library.
+ * A Text shape, providing a component name that matches the component name in the library: `Component=xxx` where xxx is the name of the element in the Compact Model Library. 
 ![Shapes to be fabricated, drawn on silicon layer](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec3.png)
 
 3. Text description of this component.  Ideally a journal paper reference.  Placed on the Text layer.
