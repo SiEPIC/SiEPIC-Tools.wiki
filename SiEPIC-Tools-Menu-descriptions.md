@@ -101,6 +101,12 @@ This function does the following:
 
 The S-Parameter file will be an NxNxW matrix, where N = Number of Ports X Number of Modes per port, and W = number of wavelength points (frequency_points_monitor).  Example, YBranch for TE & TM simulation will be a 6x6 matrix. This will take a total of 6 FDTD simulations (injection into each port, and for each polarization).
 
+### Video:
+Here is a video excerpt from an edX Phot1x Live Q&A, where we discussed how to simulate a component from a layout in KLayout, using Lumerical FDTD. The simulation generates the S-Parameters, which are loaded into INTERCONNECT, and which allows for Circuit Simulations.
+
+[![SiEPIC-Tools component simulation](https://img.youtube.com/vi/qWtbPcVbAbY/0.jpg)](https://youtu.be/qWtbPcVbAbY "SiEPIC-Tools component simulation")
+
+<http://www.youtube.com/watch?v=qWtbPcVbAbY>
 
 
 # Measurement Data
