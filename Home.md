@@ -11,8 +11,8 @@ For Users:
 For Developers:
 * [[Contributing|Contributing.md]]
 * Creating your own components
-  * [[Component and PCell Layout requirements|Component-and-PCell-Layout]]
+  * [[Layout requirements for Components, including fixed GDS cells and Parameterized cells (PCells)|Component-and-PCell-Layout]]
+  * [[Tutorial on linking a compact model to a layout, for circuit simulations|KLayout-INTERCONNECT-custom-component]]
 * Implementation details:
   * [[Netlist extraction|Implementation-of-Netlist-Extraction]]
   * [[Circuit Simulations|Implementation-of-Circuit-Simulations]]
-
