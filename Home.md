@@ -1,6 +1,6 @@
 ## Welcome to the SiEPIC-Tools wiki!
 
-For Users:
+### For Users:
 * [[About SiEPIC-Tools - todo|[todo]]
 * [[Installation Instructions|Installation]]
 * [[SiEPIC-Tools menu descriptions|SiEPIC-Tools-Menu-descriptions]]
@@ -8,7 +8,7 @@ For Users:
 * [[Mentor Calibre DRC|Calibre-in-KLayout]]
 * [[GSiP Technology and Process Design Kit - todo|todo]]
 
-For Developers:
+### For Developers:
 * [[Contributing|Contributing.md]]
 * Creating your own components
   * [[Layout requirements for Components, including fixed GDS cells and Parameterized cells (PCells)|Component-and-PCell-Layout]]
