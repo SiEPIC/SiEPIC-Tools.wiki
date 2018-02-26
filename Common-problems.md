@@ -4,8 +4,18 @@
 
 When adding an instance, and selecting the Library drop-down, the desired library is missing. 
 
-* This could be because the libraries are attached to specific technologies.  If the wrong technology, or no technology, is selected, the desired library will not appear. To check which technology is active, look at the bottom of the KLayout window.  Next to the "T" is displayed the active technology. The solution is to:
+* This could be because the libraries are attached to specific technologies, and if the wrong technology, or no technology, is selected, the desired library will not appear. To check which technology is active, look at the bottom of the KLayout window.  Next to the "T" is displayed the active technology. The solution is to:
 
   * KLayout menu File | Layout Properties... the choose Technology and find the correct one (e.g., EBeam, GSiP), or,
 
   * Toolbar "T", click on the drop-down and select the desired technology to update the toolbar action.  Then click on the "T" icon to activate the technology. 
+
+## Unable to create a new layout
+
+There is no menu File | New Layout.  By default, KLayout starts in read-only mode.  Solution:
+
+* KLayout menu File | Setup (on Windows) or KLayout | Preferences (on MacOS)
+* Application | Editing Mode
+* turn on "Use editing mode by default"
+* OK
+* Quit and restart KLayout
