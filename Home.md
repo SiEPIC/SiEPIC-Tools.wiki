@@ -5,6 +5,7 @@
 * [[Installation Instructions|Installation]]
 * [[SiEPIC-Tools menu descriptions|SiEPIC-Tools-Menu-descriptions]]
 * [[KLayout and SiEPIC-Tools hotkeys|KLayout-SiEPIC-Tools-hotkeys]]
+* [[Common problems|Common-problems]]
 * [[Mentor Calibre DRC|Calibre-in-KLayout]]
 * [[GSiP Technology and Process Design Kit - todo|todo]]
 * [[Submitting your GDS design to a foundry for manufacturing|Submitting-your-design-for-manufacturing]]
