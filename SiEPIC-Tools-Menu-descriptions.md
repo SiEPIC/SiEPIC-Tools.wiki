@@ -51,7 +51,8 @@ Functional verification is implemented in SiEPIC-Tools and includes:
 
 * **Design for Test checking**: These parameters are specified in the DFT.xml file, specific to each technology. [DFT.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml) and [DFT.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/DFT.xml)
   * opt_in label required: Automated test opt_in labels are required for measurements. Labels must be formatted as
-    * **opt_in_<polarization>_<wavelength>_<type>_<deviceID>_<parameters>**, where polarization and wavelength are defined in DFT.xml, e.g., TE and 1550; type is for the automated probe station to know what type of device is being measured, e.g., "device", deviceID is a user specific device name, and parameters are optional fields for the user.
+
+    * **opt\_in\_{polarization}\_{wavelength}\_{type}\_{deviceID}\_{parameters}**, where polarization and wavelength are defined in DFT.xml, e.g., TE and 1550; type is for the automated probe station to know what type of device is being measured, e.g., "device", deviceID is a user specific device name, and parameters are optional fields for the user.
 
   * opt_in label uniqueness: Automated test opt_in labels should be unique.
   * opt_in label location: Automated test opt_in labels must be placed near the tip of the grating coupler, namely near the (0,0) point of the cell.
