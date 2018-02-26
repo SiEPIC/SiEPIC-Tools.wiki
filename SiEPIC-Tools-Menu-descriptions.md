@@ -16,9 +16,9 @@ To create a waveguide:
 
     * Radius: as defined to the middle of the waveguide. 
 
-    * Bezier Parameter for adiabatic bends: when unselected, the bend is a circle corner; selected allows for optimized adiabatic bends.  The following is a simulation result for TE 1550 nm strip waveguides with dimensions of 500 x 220 nm:
+    * Bezier Parameter for adiabatic bends: when unselected, the bend is a circle corner; selected allows for optimized adiabatic bends.  The following is a simulation result for TE 1550 nm strip waveguides with dimensions of 500 x 220 nm: 
 
-![](img/bezier_bendloss_strip.png)
+      ![](img/bezier_bendloss_strip.png)
 
 
 ## Waveguide to Path
