@@ -1,14 +1,22 @@
 # Common problems with KLayout and SiEPIC-Tools:
 
-## Missing library
+## Technology set to (Default)
 
-When adding an instance, and selecting the Library drop-down, the desired library is missing. 
+SiEPIC-Tools require the technology to be set, e.g., to EBeam or GSiP.
 
-* This could be because the libraries are attached to specific technologies, and if the wrong technology, or no technology, is selected, the desired library will not appear. To check which technology is active, look at the bottom of the KLayout window.  Next to the "T" is displayed the active technology. The solution is to:
+To check which technology is active, look at the bottom of the KLayout window.  Next to the "T" is displayed the active technology. If it is set to (Default), please change it:
 
   * KLayout menu File | Layout Properties... the choose Technology and find the correct one (e.g., EBeam, GSiP), or,
 
   * Toolbar "T", click on the drop-down and select the desired technology to update the toolbar action.  Then click on the "T" icon to activate the technology. 
+
+
+## Missing library
+
+When adding an instance, and selecting the Library drop-down, the desired library is missing. 
+
+* This could be because the libraries are attached to specific technologies, and if the wrong technology, or no technology, is selected, the desired library will not appear. See above on how to set the technology.
+
 
 ## Unable to create a new layout
 
