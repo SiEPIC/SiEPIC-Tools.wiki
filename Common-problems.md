@@ -24,3 +24,7 @@ There is no menu File | New Layout.  By default, KLayout starts in read-only mod
 
 You can safely ignore these errors. These are warnings that the MC_* variables haven't been defined. These are defined during a circuit simulation launched by KLayout. Their purpose is to enable Monte Carlo simulations.
 
+## "Stream has unknown format" during Package Manager installation
+
+You can safely ignore these errors. 
+
