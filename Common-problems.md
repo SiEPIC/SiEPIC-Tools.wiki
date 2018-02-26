@@ -19,3 +19,8 @@ There is no menu File | New Layout.  By default, KLayout starts in read-only mod
 * turn on "Use editing mode by default"
 * OK
 * Quit and restart KLayout
+
+## Lumerical INTERCONNECT errors: MC_uniformity_width, MC_grid, ..., is not a valid function or variable name
+
+You can safely ignore these errors. These are warnings that the MC_* variables haven't been defined. These are defined during a circuit simulation launched by KLayout. Their purpose is to enable Monte Carlo simulations.
+
