@@ -2,15 +2,23 @@
 
 # Waveguides
 
-## Waveguide from Path
+## Path to Waveguide
 
+To create a waveguide:
 
-# Support for bezier bends
+* draw a Path on the waveguide layer
+* hotkey "W", or menu SiEPIC | Waveguides | Path to Waveguide
+* This brings up a set of choices, which are specified in the WAVEGUIDES.xml file, specific to each technology. [WAVEGUIDES.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/WAVEGUIDES.xml) and [WAVEGUIDES.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/WAVEGUIDES.xml)
 
-The following is for TE 1550 nm strip waveguide 500 x 220 nm:
+  * Configuration drop-down: one of the pre-configured waveguide types. Choosing one changes the parameters in the Bend Specifications.
+
+  * Bend Specifications: 
+
+    * Radius: as defined to the middle of the waveguide. 
+
+    * Bezier Parameter for adiabatic bends: when unselected, the bend is a circle corner; selected allows for optimized adiabatic bends.  The following is a simulation result for TE 1550 nm strip waveguides with dimensions of 500 x 220 nm:
 
 ![](img/bezier_bendloss_strip.png)
-
 
 
 ## Waveguide to Path
@@ -49,7 +57,7 @@ Functional verification is implemented in SiEPIC-Tools and includes:
   * Manhattan: The first and last waveguide segment need to be Manhattan (vertical or horizontal) so that they can connect to device pins.
 
 * **Component checking**
-  * Flattened component: SiEPIC-Tools Verification, Netlist extraction, and Simulation only functions on hierarchical layouts, and not on flattened layouts.  
+  * Flattened component: SiEPIC-Tools Verification, Netlist extraction, and Simulation only function on hierarchical layouts, and not on flattened layouts.  
   * Overlapping component: defined as overlapping DevRec layers; touching is ok.
 
 * **Connectivity checking**
