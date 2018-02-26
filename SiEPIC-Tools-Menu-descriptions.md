@@ -3,6 +3,16 @@
 # Waveguides
 
 ## Waveguide from Path
+
+
+# Support for bezier bends
+
+The following is for TE 1550 nm strip waveguide 500 x 220 nm:
+
+![](img/bezier_bendloss_strip.png)
+
+
+
 ## Waveguide to Path
 ## Measure Wavelength Length Difference
 ## Measure Waveguide Length
