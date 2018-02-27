@@ -68,7 +68,7 @@ Functional verification is implemented in SiEPIC-Tools and includes:
   * Missing compact model: Compact model are required for all components to perform simulations. Possible reasons: 1) Please run SiEPIC | Simulation | Setup Lumerical INTERCONNECT and CML, to make sure that the Compact Model Library is installed in INTERCONNECT, and that KLayout has a list of all component models. 2) the library does not have a compact model for this component.
 
 * **Design for Test checking**: These parameters are specified in the DFT.xml file, specific to each technology. [DFT.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml) and [DFT.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/DFT.xml)
-  * opt_in label required: Automated test opt_in labels are required for measurements. Labels must be formatted as
+  * opt_in label required: Automated test opt_in labels are required for measurements. Labels must be on the layer "Text", and formatted as
 
     * **opt\_in\_{polarization}\_{wavelength}\_{type}\_{deviceID}\_{parameters}**, where polarization and wavelength are defined in DFT.xml, e.g., TE and 1550; type is for the automated probe station to know what type of device is being measured, e.g., "device", deviceID is a user specific device name, and parameters are optional fields for the user.
 
