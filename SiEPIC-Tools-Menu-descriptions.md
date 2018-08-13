@@ -113,9 +113,10 @@ This function does the following:
   - mode_selection: "1" = TE, "2" = TM, "1,2" = TE and TM.  Presently TM doesn't work correctly.
   - convergence_tests: 1 = True, 0 = False. This performs rapid FDTD simulations with a sweep of the simulation boundary to make sure it is large enough. This is particularly important for sub-wavelength grating devices, where the mode source may be in the strip waveguide and highly confined, but the light propagating in the device has a large mode area (low effective index), hence requires a much larger simulation region.
   - mesh_accuracy: value from 1 to 8. 1 is a fast simulation to verify that everything is working. 3 or 4 is typically sufficiently accurate.
-  - Perform-quick-corner-analysis, Perform-final-corner-analysis: not yet implemented
+  - Perform-quick-corner-analysis: perform simulations of the process corners at the beginning to help study anticipate variability.
+  - Perform-final-corner-analysis: creates a model that is suitable for Monte Carlo simulations.
 
-- auto export the layout (as polygons) for the selected device.
+- auto-export the layout (as polygons) for the selected device.
 - configure FDTD using Component and Pin information; FDTD Ports with correct direction, polarization (single mode, or simulate for multiple modes).
 - run a single simulation: user can verify it is working
 - perform convergence testing on Z-span
