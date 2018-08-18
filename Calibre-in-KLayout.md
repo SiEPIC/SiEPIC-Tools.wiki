@@ -51,14 +51,14 @@ on Linux or OSX:
 
 **4.** Save and close. ssh can now find the configuration with the name “drc” for Calibre.
 
-**5.**	Execute the following commands, **replacing “user@ip” with the username and IP of the Calibre server**
+**5.**	Execute the following commands to copy the ssh key to the remote server
 
     cat id_rsa.pub | ssh drc "mkdir .ssh"
     cat id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
 
 **6.** You will have to enter a password
 
-**7.** Close the shell, passwordless login should now be working.  Verify it works in the terminal:
+**7.** Exit the shell, passwordless login should now be working.  Verify it works in the terminal:
 
     ssh drc
 
