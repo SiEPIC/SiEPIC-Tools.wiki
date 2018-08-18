@@ -64,7 +64,9 @@ on Linux or OSX:
 
 This should get you logged in to the remote machine immediately, without asking for a password.
 
-# Copying Calibre rule files to the remote server, where you replace xxxx with the path on your local computer for the Calibre rule files
+# Copying Calibre rule files to the remote server
+
+If the server does not already have the rule files, copy them as follows, where you replace xxxx with the path on your local computer:
 
     ssh drc "mkdir calibre_rule_decks"
     scp xxxx/* drc:calibre_rule_decks
