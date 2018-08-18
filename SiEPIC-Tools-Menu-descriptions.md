@@ -45,9 +45,9 @@ Examples of scripted layout implementation.
 
 Design for Manufacturing (DFM) checking can be performed using Mentor Calibre, running on an external Linux server. Typically a foundry provides a set of design rules in a DRC file, containing: minimum feature size, minimum feature spacing, inclusion and exclusion rules, and pattern density requirements.
 
-## Connectivity Layout Check
+## Functional Layout Check
 
-Functional verification is implemented in SiEPIC-Tools and includes:
+Functional design verification is implemented in SiEPIC-Tools and includes:
 
 * **Waveguide checking**
 
