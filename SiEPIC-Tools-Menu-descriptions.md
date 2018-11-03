@@ -68,7 +68,11 @@ Functional design verification is implemented in SiEPIC-Tools and includes:
   * Missing compact model: Compact model are required for all components to perform simulations. Possible reasons: 1) Please run SiEPIC | Simulation | Setup Lumerical INTERCONNECT and CML, to make sure that the Compact Model Library is installed in INTERCONNECT, and that KLayout has a list of all component models. 2) the library does not have a compact model for this component.
 
 * **Design for Test checking**: These parameters are specified in the DFT.xml file, specific to each technology. [DFT.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/DFT.xml) and [DFT.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/DFT.xml)
-  * opt_in label required: Automated test opt_in labels are required for measurements. Labels must be on the layer "Text", and formatted as
+
+  * Implemented using Python functions, rather than the KLayout DRC script language. Allows for more complex rule creation, including loading parameters from XML files. Existing code can be adjusted for different parameters, or modified and extended to deal with different DFT constraints (e.g., Design for Packaging constraints for bond pad locations and pitch). Default DFT code is for automated testing (e.g., using a [MapleLeaf Photonics automated silicon photonics probe station](http://mapleleafphotonics.com)) with fibre arrays aligned to vertical grating couplers. Could be adjusted for edge coupling and electrical test.
+
+
+  * opt_in label required: Automated test opt_in labels are used to generate the test vectors for automated measurements. Labels must be on the layer "Text", and formatted as
 
     * **opt\_in\_{polarization}\_{wavelength}\_{type}\_{deviceID}\_{parameters}**, where polarization and wavelength are defined in DFT.xml, e.g., TE and 1550; type is for the automated probe station to know what type of device is being measured, e.g., "device", deviceID is a user specific device name, and parameters are optional fields for the user.
 
@@ -96,7 +100,7 @@ Functional design verification is implemented in SiEPIC-Tools and includes:
 - Check if all components in the present layout have associated Compact Models in Lumerical INTERCONNECT. Do this before running a simulation.
 
 ## Circuit Simulation: Lumerical Interconnect
-- Export the present layout as a netlist, and simulate the circuit. Requires a Laser and detector to be included in the layout.
+- Export the present layout as a netlist, and simulate the circuit. Requires a Laser and detector to be included in the layout, or opt_in labels to generate the test vector, e.g., for a [MapleLeaf Photonics automated silicon photonics probe station](http://mapleleafphotonics.com).
 ## Circuit Simulation: Lumerical Interconnect, Monte Carlo
 - Same as above, except perform several simulations, taking into account the correlations due to the layout
 ## Circuit Simulation: Lumerical Interconnect, Update Netlist
