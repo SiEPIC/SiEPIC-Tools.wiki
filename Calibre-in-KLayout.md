@@ -60,7 +60,7 @@ on Linux or OSX:
 **5.**	Execute the following commands to copy the ssh key to the remote server
 
     ssh drc "mkdir .ssh"
-    cat id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
+    type id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
 
 **6.** You will have to enter a password
 
