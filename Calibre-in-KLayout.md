@@ -34,6 +34,12 @@ on Windows:
     touch config
     notepad config
 
+or Windows:
+
+
+    cd C:%HOMEPATH%\.ssh
+    notepad config
+    ren config.txt config
 
 on Linux or OSX:
 
