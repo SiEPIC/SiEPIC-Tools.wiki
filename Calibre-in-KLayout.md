@@ -34,13 +34,6 @@ on Windows:
     touch config
     notepad config
 
-or Windows:
-
-
-    cd C:%HOMEPATH%\.ssh
-    notepad config
-    ren config.txt config
-
 on Linux or OSX:
 
     cd ~/.ssh
@@ -59,10 +52,13 @@ on Linux or OSX:
 
 **5.**	Execute the following commands to copy the ssh key to the remote server
 
-    ssh drc "mkdir .ssh"
-    type id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
+on Windows: 
 
-Note: on a Mac/Linux machine, replace "type" with "cat".
+    type id_rsa.pub | ssh drc "mkdir .ssh; cat >> ~/.ssh/authorized_keys"
+
+on Linux or OSX:
+
+    cat id_rsa.pub | ssh drc "mkdir .ssh; cat >> ~/.ssh/authorized_keys"
 
 **6.** You will have to enter a password
 
