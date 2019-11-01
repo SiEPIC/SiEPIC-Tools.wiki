@@ -62,6 +62,8 @@ on Linux or OSX:
     ssh drc "mkdir .ssh"
     type id_rsa.pub | ssh drc "cat >> ~/.ssh/authorized_keys"
 
+Note: on a Mac/Linux machine, replace "type" with "cat".
+
 **6.** You will have to enter a password
 
 **7.** Exit the shell, passwordless login should now be working.  Verify it works in the terminal:
