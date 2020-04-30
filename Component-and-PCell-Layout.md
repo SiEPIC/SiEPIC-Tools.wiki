@@ -30,18 +30,21 @@ The purposes of the DevRec and PinRec layers are to:
 4. OPTICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
  * A Path shape (only) identifying the pin. The waveguide will be snapped to the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.  The Path is used to identify it as an optical pin.  
    * The pin directions in all components must be consistent so that we can identify which pins can connect to with other ones. By convention, we define that the path indicates which way the signal is LEAVING the component (path starts with the point inside the DevRec, with the second point outside).
- * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  The pins are exported in the netlist by alphabetical order.  Typically numbered left to right, top to bottom.  The pin order must match in the Lumerical Compact Model Library (CML).
+ * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  Note that we require that the pin text label be at the midpoint of the path.  We recommend having the DevRec crossing through the same midpoints of all pins.
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec5.png)
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)
 Details on the PinRec Text pin label:
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec7.png)
 Details on the PinRec Path pin shape:
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec8.png)
-Note that we require that the pin text label be at the midpoint of the path.  We recommend having the DevRec crossing through the same midpoints of all pins.
+
+*  The pins are exported in the netlist in alphabetical order. The pin order **must** match the port order in the Lumerical Compact Model Library (CML). If you cannot achieve this with alphabetical ordering alone, then you can enforce explicit ordering by adding a number to the beginning of the pin names, as follows:  01_xxx, 02_xxx, .... NN_xxx. Note that all pins must be numbered (including electrical) in order for explicit ordering to work.
+![Port order in Lumerical INTERCONNECT](https://user-images.githubusercontent.com/21271928/80663190-4d34fb00-8a61-11ea-986f-d0f143f76f82.png)
+
 
 5. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
  * A Box shape (only) identifying the pin. Do not use a Path for this.  The Box is used to identify it as an electrical pin.
- * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order.  The pin order must match in the Lumerical Compact Model Library (CML).
+ * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order, or they can be explicitly numbered (01_xxx, 02_xxx, .... NN_xxx) to match the Lumerical Compact Model Library (CML).
 
 6. OPTICAL IO PINS - Optical fibre target layer - FbrTgt.  We need:
  * A Polygon shape (only) identifying the pin. The Polygon on the FbrTgt layer is used to identify it as an optical pin, and is typically a circle representing the size of the optical beam.

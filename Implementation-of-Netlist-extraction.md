@@ -179,6 +179,7 @@ The steps are:
     - the subckt has a definition of `.subckt chip_name electrical_IO_pins ... optical_IO_pins ...` 
     - variables required for Monte Carlo (define variables even when not using MC simulations)
     - make a list of all components, including their nets, library, and parameters; include location, flip, mirror and rotation
+       - When netlisting each component, check pin names to see if they are explicitly ordered numerically (requires every pin name to start with a digit [i.e. 00, 01, .. NN]). If they are not ordered, then default ordering is used: electrical, optical IO, then optical
   - add an Optical Network Analyzer to the main spice file, including the parameters found from the opt_in label and DFT rules; connect it to the subckt.
 - return the two spice files (main and subckt)
 
