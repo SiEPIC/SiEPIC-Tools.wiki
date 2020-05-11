@@ -9,7 +9,7 @@
 Option 1: Choose the HomeBrew-Python3 version. Mac OS is missing the required OpenSLL. Install HomeBrew: https://brew.sh, Then in a Terminal window, enter: brew install openssl, Then start KLayout
  * tested with: HW-klayout-0.26.5-macOS-Catalina-1-qt5Brew-RsysPhb37.dmg
 
-* Option 2: Choose the HomeBrew Environment version, Install HomeBrew: https://brew.sh, Then in a Terminal window, enter:   brew install python3;   brew install openssl; Then start KLayout
+Option 2: Choose the HomeBrew Environment version, Install HomeBrew: https://brew.sh, Then in a Terminal window, enter:   brew install python3;   brew install openssl; Then start KLayout
  * tested with: LW-klayout-0.26.5-macOS-Catalina-1-qt5Brew-Rhb27Phb37.dmg
 
 In case it doesn't work (keeps trying to install numpy), try the following:
