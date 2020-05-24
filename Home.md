@@ -11,7 +11,7 @@
 * [[Submitting your GDS design to a foundry for manufacturing|Submitting-your-design-for-manufacturing]]
 
 ### For Developers:
-* [[Contributing|Contributing.md]]
+* [[Contributing|Contributing]]
 * Creating your own components
   * [[Layout requirements for Components, including fixed GDS cells and Parameterized cells (PCells)|Component-and-PCell-Layout]]
   * [[Tutorial on linking a compact model to a layout, for circuit simulations|KLayout-INTERCONNECT-custom-component]]
