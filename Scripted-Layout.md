@@ -109,6 +109,9 @@ The waveguide location is determined using one of the following approaches:
 
 
 `# Waveguides:`
+
+`waveguide_type='Strip TE 1550 nm, w=500 nm'`
+
 `connect_pins_with_waveguide(instGC1, 'opt1', instY1, 'opt1', waveguide_type=waveguide_type)`
 
 
