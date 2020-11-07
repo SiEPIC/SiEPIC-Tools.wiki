@@ -8,10 +8,12 @@
 
 Note: the standard KLayout distribution uses Python 2, which is deprecated and is missing some features we rely on for more advanced layouts. However, you will still get most of the functionality.  The preferred options are:
 
-Option 1: Choose the HomeBrew-Python3 version. Mac OS is missing the required OpenSLL. Install HomeBrew: https://brew.sh, Then in a Terminal window, enter: brew install openssl, Then start KLayout
+Option – Anaconda: LW-klayout-0.26.8-macOS-Catalina-1-qt5Ana3-Rana3Pana3.dmg: tested on both OSX 10.15 and 10.14 – using Anaconda3 which needs to be installed separately. Follow installation notes bundled with the software.
+
+Option – Homebrew: Choose the HomeBrew-Python3 version. Mac OS is missing the required OpenSLL. Install HomeBrew: https://brew.sh, Then in a Terminal window, enter: brew install openssl, Then start KLayout
  * tested with: HW-klayout-0.26.5-macOS-Catalina-1-qt5Brew-RsysPhb37.dmg
 
-Option 2: Choose the HomeBrew Environment version, Install HomeBrew: https://brew.sh, Then in a Terminal window, enter:   brew install python3;   brew install openssl; Then start KLayout
+Option – Homebrew: Choose the HomeBrew Environment version, Install HomeBrew: https://brew.sh, Then in a Terminal window, enter:   brew install python3;   brew install openssl; Then start KLayout
  * tested with: LW-klayout-0.26.5-macOS-Catalina-1-qt5Brew-Rhb27Phb37.dmg
 
 In case it doesn't work (keeps trying to install numpy), try the following:
