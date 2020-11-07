@@ -10,11 +10,17 @@
 * [[GSiP Technology and Process Design Kit - todo|todo]]
 * [[Submitting your GDS design to a foundry for manufacturing|Submitting-your-design-for-manufacturing]]
 
-### For Developers:
-* [[Contributing|Contributing]]
+### For component (scripted PCells) developers:
 * Creating your own components
   * [[Layout requirements for Components, including fixed GDS cells and Parameterized cells (PCells)|Component-and-PCell-Layout]]
   * [[Tutorial on linking a compact model to a layout, for circuit simulations|KLayout-INTERCONNECT-custom-component]]
+
+### For scripted layout designers:
+
+* [[Scripted Layout| Scripted-Layout]]
+
+### For SiEPIC-Tools Developers:
+* [[Contributing|Contributing]]
 * Implementation details:
   * [[Netlist extraction|Implementation-of-Netlist-Extraction]]
   * [[Circuit Simulations|Implementation-of-Circuit-Simulations]]
