@@ -115,6 +115,32 @@ The waveguide location is determined using one of the following approaches:
 `connect_pins_with_waveguide(instGC1, 'opt1', instY1, 'opt1', waveguide_type=waveguide_type)`
 
 
+## Querying components to find their Pin positions
+
+This returns the (x,y) coordinates of the specific pin for an instance: 
+
+`instGC1_pin1 = instGC1.pinPoint('opt1')`
+`instY1_pin1 = instY1.pinPoint('opt1')`
+
+`x = instY1_pin1.x`
+`y = instY1_pin1.y`
+
+## Creating a Path, then using the Path to Waveguide functionality
+
+It is possible to draw a Path, and convert it to a waveguide, including snapping the waveguide to the nearest pin. The following creates a Path with three vertices taken from the pins.
+
+`path = Path([instY1_pin1, Point(instY1_pin1.x+1000, instGC1_pin1.y), instGC1_pin1], wg_width)`
+`cell.shapes(LayerSiN).insert(path)`
+
+Next you can Convert the paths to waveguides
+
+`path_to_waveguide(cell = cell, snap=True, verbose=False, params = {'width': wg_width_um, 'adiabatic': True, 'radius': 5.0, 'bezier': 0.2, 'wgs': [{'width': wg_width_um, 'layer': waveguide_layer, 'offset': 0.0}]})`
+
+or using default waveguide parameters:
+`path_to_waveguide()`
+
+
+
 ## Examples:
 
 Example scripted layouts are provided in each PDK, for example:
