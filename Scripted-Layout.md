@@ -145,6 +145,7 @@ or using default waveguide parameters:
 
 Example scripted layouts are provided in each PDK, for example:
 
-"Example - MZI Script" in the SiEPIC_EBeam_PDK, which is accessed via the menu SiEPIC > Example Layouts > Simple MZI Script, by Lukas Chrostowski: 
-https://github.com/SiEPIC/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/pymacros/Example_scripted_layouts/Example%20-%20MZI%20script.lym
+- "MZI" in the SiEPIC_EBeam_PDK, is accessed via the menu SiEPIC > Example Layouts > Simple MZI, https://github.com/SiEPIC/SiEPIC_EBeam_PDK/tree/master/klayout_dot_config/tech/EBeam/pymacros/Example_scripted_layouts
+- https://github.com/SiEPIC/SiEPIC_AMF_Library/tree/master/SiEPIC_AMF_Library_KLayout/Example_Scripted_Layouts
+
 
