@@ -139,7 +139,19 @@ Next you can Convert the paths to waveguides
 or using default waveguide parameters:
 `path_to_waveguide()`
 
+## to_itype
 
+Convert x in microns (float) to database units (integers); do it carefully to avoid rounding errors due to float representation in Python
+
+Usage: 
+
+`from SiEPIC.extend import to_itype`
+
+`to_itype(x,dbu)`
+
+ - x is a float
+ - dbu is the database, pya.Layout().dbu
+ - returns, value in integers
 
 ## Examples:
 
