@@ -110,6 +110,14 @@ Functional design verification is implemented in SiEPIC-Tools and includes:
 
 ## Component: component FDTD simulations for S-Parameters, create Compact Model
 
+Summary:
+- run FDTD simulations and generate S-Parameters for a component. 
+- Presently works for a single layer, reading only geometries from the "Waveguide" layer
+
+Usage:
+- select a component, then run the menu item
+
+
 This function does the following:
 - reads the file FDTD.xml to configure the fabrication process and simulation parameters
   - one for each technology, located anywhere in the respective "tech" folder. You can edit this file using an external editor to configure the default parameters. If the technology is installed via the Package Manager, note that the file will get over-written the next time the package is updated.
