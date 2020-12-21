@@ -166,3 +166,12 @@ Example scripted layouts are provided in each PDK, for example:
 
 - "Test structures - microring filter" for the AMF technology (private repository), https://github.com/SiEPIC/SiEPIC_AMF_Library/tree/master/SiEPIC_AMF_Library_KLayout/Example_Scripted_Layouts
 
+## Avoiding KLayout crashes
+
+- A common way for KLayout to crash is if a GUI cell or shape selection is deleted by the script. To avoid this, use the following at the beginning of the script:
+
+    `from SiEPIC.utils import get_layout_variables`
+
+    `TECHNOLOGY, lv, ly, cell = get_layout_variables()`
+
+    `lv.clear_object_selection()`
