@@ -45,8 +45,8 @@ Details on the PinRec Path pin shape:
 ![Port order in Lumerical INTERCONNECT](https://user-images.githubusercontent.com/21271928/80663190-4d34fb00-8a61-11ea-986f-d0f143f76f82.png)
 
 
-5. ELECTRICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
- * A Box shape (only) identifying the pin. Do not use a Path for this.  The Box is used to identify it as an electrical pin.
+5. ELECTRICAL PINS - Pin Recognition layer - PinRecM. We need two shapes:
+ * A Path shape (only) identifying the pin. The Path is used to identify it as an electrical pin with a direction (same as optical pin).
  * A Text shape, with the name of the pin.  It must be located inside the Box shape.  The pins are exported in the netlist by alphabetical order, or they can be explicitly numbered (01_xxx, 02_xxx, .... NN_xxx) to match the Lumerical Compact Model Library (CML).
 
 6. OPTICAL IO PINS - Optical fibre target layer - FbrTgt.  We need:
