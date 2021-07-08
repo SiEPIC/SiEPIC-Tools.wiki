@@ -2,13 +2,17 @@
 
 # Waveguides
 
+Waveguide types are defined within each PDK, specific to each technology, in a WAVEGUIDES.xml file.  Users may add additional waveguide types by creating a WAVEGUIDES_custom.xml file (all WAVEGUIDES_*.xml files are loaded).
+Examples of waveguide specification files: [WAVEGUIDES.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/WAVEGUIDES.xml) and [WAVEGUIDES.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/WAVEGUIDES.xml)
+
+
 ## Path to Waveguide
 
 To create a waveguide:
 
 * draw a Path on the waveguide layer
 * hotkey "W", or menu SiEPIC | Waveguides | Path to Waveguide
-* This brings up a set of choices, which are specified in the WAVEGUIDES.xml file, specific to each technology. [WAVEGUIDES.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/WAVEGUIDES.xml) and [WAVEGUIDES.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/WAVEGUIDES.xml)
+* This brings up a set of choices, which are specified in the WAVEGUIDES.xml file, specific to each technology. 
 
   * Configuration drop-down: one of the pre-configured waveguide types. Choosing one changes the parameters in the Bend Specifications.
 
