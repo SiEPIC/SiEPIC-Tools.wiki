@@ -33,7 +33,13 @@ The purposes of the DevRec and PinRec layers are to:
 4. OPTICAL PINS - Pin Recognition layer - PinRec. We need two shapes:
  * A Path shape (only) identifying the pin. The waveguide will be snapped to the path, and at the mid-point. Do not use a Polygon or a Box for this.  The Path is necessary since a) it provides information on the direction the waveguide must go, b) it makes it very easy to detect offset pin-to-waveguide connections and width mismatches.  The Path is used to identify it as an optical pin.  
    * The pin directions in all components must be consistent so that we can identify which pins can connect to with other ones. By convention, we define that the path indicates which way the signal is LEAVING the component (path starts with the point inside the DevRec, with the second point outside).
- * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  Note that we require that the pin text label be at the midpoint of the path.  We recommend having the DevRec crossing through the same midpoints of all pins.
+ * A Text shape, with the name of the pin.  It must be located exactly in the mid-point of the Path shape.  Note that we require that the pin text label be at the midpoint of the path.  
+
+Notes: 
+1. The waveguide should be straight at the pin. A pin that features a curved or tapered waveguide means that the performance of the component will change depending on what it is connected to.  
+2. The waveguide should overlap completely with the PinRec. This allows DRC checking to compare the PinRec and waveguide layers, and is used to detect waveguide disconnects, waveguide pin width mismatches, and waveguide material mismatches.
+
+We recommend having the DevRec crossing through the same midpoints of all pins.
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec5.png)
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)
 Details on the PinRec Text pin label:
