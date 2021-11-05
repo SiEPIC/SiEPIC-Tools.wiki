@@ -32,9 +32,10 @@ In case there are errors with KLayout's Package Manager, an alternative means to
 * Install GitHub Desktop https://desktop.github.com/ (for Windows and Mac OSX users; Linux users need to use git)
 * Install this repository using GitHub Desktop: go to the main page (https://github.com/SiEPIC/SiEPIC-Tools), then click on the green button Code > Open in GitHub Desktop
 * Follow instructions in GitHub Desktop.  The installation script assumes the default install folders.
-* in GitHub, menu Repository > Show in Finder, then go to folder Documentation / Developers
+* in GitHub, menu Repository > {Show in Explorer, or Show in Finder}, then go to folder Documentation / Developers
 * Then run the installation script (creates symbolic links), either:
   * SiEPIC_Devs_Installer.bat (for Windows)
+    * to run it, right-click on the file, and choose "Run as Administrator"
   * symbolic_links_from_GitHub_to_KLayout.sh (for Mac OSX)
 * Restart KLayout
 * You should see a new menu item, "SiEPIC" with the version number
