@@ -44,8 +44,7 @@ We recommend having the DevRec crossing through the same midpoints of all pins.
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec6.png)
 Details on the PinRec Text pin label:
 ![Pin Recognition layer - PinRec](https://s3.amazonaws.com/edx-course-phot1x-chrostowski/SiEPIC_EBeam_PDK/Component_Rec7.png)
-Details on the PinRec Path pin shape:
- * e.g., opt3, leaving the cell, the points are: 14.950, -2.750; 15.050, -2.750.
+Details on the PinRec Path pin shape: leaving the cell, the points are: 14.950, -2.750; 15.050, -2.750.
 
 *  The pins are exported in the netlist in alphabetical order. The pin order **must** match the port order in the Lumerical Compact Model Library (CML). If you cannot achieve this with alphabetical ordering alone, then you can enforce explicit ordering by adding a number to the beginning of the pin names, as follows:  01_xxx, 02_xxx, .... NN_xxx. Note that all pins must be numbered (including electrical) in order for explicit ordering to work.
 ![Port order in Lumerical INTERCONNECT](https://user-images.githubusercontent.com/21271928/80663190-4d34fb00-8a61-11ea-986f-d0f143f76f82.png)
