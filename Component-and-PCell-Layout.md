@@ -61,3 +61,44 @@ Details on the PinRec Path pin shape: leaving the cell, the points are: 14.950, 
 ### Notes on hierarchy within components
 
 Hierarchy is permissible, however, all the DevRec and PinRec shapes must be in the component top cell.
+
+### Writing PCells
+
+PCells are defined using KLayout's standard PCell format.  See the KLayout Macro Templates, PCell Template.
+
+SiEPIC-Tools provides additional functionality:
+
+- The PCell can have a drop-down menu of a Waveguide from the Technology:
+
+```
+  def __init__(self):
+    super(wg_heater, self).__init__()
+    from SiEPIC.utils import get_technology_by_name, load_Waveguides_by_Tech
+    self.technology_name = 'EBeam'
+    TECHNOLOGY = get_technology_by_name(self.technology_name)
+    # Load all waveguides
+    self.waveguide_types = load_Waveguides_by_Tech(self.technology_name)   
+    p = self.param("waveguide_type", self.TypeList, "Waveguide Type", default = self.waveguide_types[0]['name'])
+    for wa in self.waveguide_types:
+        p.add_choice(wa['name'],wa['name'])
+```
+
+- PinRec, PinRecM, DevRec are available as layers:
+
+```
+    self.param("pinrec", self.TypeLayer, "PinRec Layer", default = TECHNOLOGY['PinRec'])
+    self.param("devrec", self.TypeLayer, "DevRec Layer", default = TECHNOLOGY['DevRec'])
+    self.param("pinrecm", self.TypeLayer, "PinRecM Layer (metal)", default=TECHNOLOGY['PinRecM'])
+```
+
+- There is a function that creates the Pins:
+
+```
+    from SiEPIC.utils.layout import make_pin
+    LayerPinRecM = self.layout.layer(self.pinrecm)
+    make_pin(self.cell, "elec1", [self.metal_width / 2, self.mh_width/2], ml_width, LayerPinRecM, 90)
+```
+Units: input can be float for microns, or int for nm
+
+
+
