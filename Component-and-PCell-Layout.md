@@ -105,5 +105,12 @@ SiEPIC-Tools provides additional functionality:
 ```
 Units: input can be float for microns, or int for nm
 
+## Importing a GDS fixed cell
+- Automated generation of DevRec and PinRec layers.
+- Menu item SiEPIC > Layout > Make SiEPIC Component from cell.  
+  - First select a cell
+  - Then specify on which sides the ports should appear
+
+
 
 
