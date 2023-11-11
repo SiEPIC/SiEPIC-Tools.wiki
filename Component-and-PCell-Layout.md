@@ -13,6 +13,11 @@ The purposes of the DevRec and PinRec layers are to:
 
 2) enable Lumerical INTERCONNECT circuit simulations.  DevRec defines the extent of the photonic component.  For example, a YBranch has 3 optical input/outputs (defined via the PinRec) and is surrounded by DevRec.  In Lumerical FDTD simulations, we can convert the DevRec into a simulation boundary condition (e.g., PML) and generate S-Parameters by placing the simulation Ports to be located where the pins are placed (PinRec).
 
+The DevRec layer is also used for verification: 
+
+1) Components should not be overlapping, as enforced by a rule that checks that there are no overlapping DevRec layers. This prevents devices from being too close causing optical cross-talk. For example, two waveguides brought close together would cause parasitic coupling. The DevRec should thus be drawn far enough away from the device, at a point where the optical fields have decayed sufficiently so that when two components are placed side by side, they do not couple.  For TE 1550 nm strip waveguides, 500-1000 nm may be sufficiently far.
+
+
 ### Steps to create a component:
 
 1. Shapes to be fabricated, drawn on silicon layer
