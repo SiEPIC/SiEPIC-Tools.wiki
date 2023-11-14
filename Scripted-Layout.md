@@ -229,4 +229,6 @@ TECHNOLOGY, lv, ly, cell = get_layout_variables()
 lv.clear_object_selection()
 ```
 
-- Other crashes occur if objects are deleted (or the order changed) but referred to later. Be careful with variables.
+- A crash can occur if objects are deleted (or the order changed) but referred to later. Be careful with variables.
+
+- A crash can occur if PCell parameters are added or removed from a PCell, and the library loaded while a layout is open.  
