@@ -160,26 +160,6 @@ x = instY1_pin1.x
 y = instY1_pin1.y
 ```
 
-## Creating a Path, then using the Path to Waveguide functionality
-
-It is possible to draw a Path, and convert it to a waveguide, including snapping the waveguide to the nearest pin. The following creates a Path with three vertices taken from the pins.
-
-```
-path = Path([instY1_pin1, Point(instY1_pin1.x+1000, instGC1_pin1.y), instGC1_pin1], wg_width)
-cell.shapes(LayerSiN).insert(path)
-```
-
-Next you can Convert the paths to waveguides
-
-```
-path_to_waveguide(cell = cell, snap=True, verbose=False, params = {'width': wg_width_um, 'adiabatic': True, 'radius': 5.0, 'bezier': 0.2, 'wgs': [{'width': wg_width_um, 'layer': waveguide_layer, 'offset': 0.0}]})
-```
-
-or using default waveguide parameters:
-```
-path_to_waveguide()
-```
-
 ## to_itype
 
 Convert x in microns (float) to database units (integers); do it carefully to avoid rounding errors due to float representation in Python
