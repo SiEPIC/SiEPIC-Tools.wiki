@@ -1,6 +1,6 @@
 # SiEPIC-Tools – Installation Instructions
 
-## Install KLayout version 0.27.3 or greater
+## Install KLayout version 0.28.15 or greater
 
 * http://www.klayout.de/build.html (Windows, Linux, MacOS)
 
