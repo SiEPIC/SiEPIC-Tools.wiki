@@ -17,6 +17,7 @@
 
 ### For scripted layout designers:
 
+* [Jupyter notebook, scripting](https://github.com/SiEPIC/SiEPIC-Tools/blob/master/Documentation/KLayout-SiEPIC-Tools%20Python%20Programming.ipynb)
 * [[Scripted Layout| Scripted-Layout]]
 
 ### For PDK Developers and Maintainers
