@@ -2,6 +2,7 @@
 
 ### For Users:
 * [[Installation Instructions|Installation]]
+* [Slides about layout, electronic photonic design, KLayout, SiEPIC-Tools, GUI and scripted design](https://docs.google.com/presentation/d/1MzOfMpBw1HopLr0Gsot7FymhEeohdGu5fkcXUJyoRsY/edit#slide=id.g223efe5d80d_0_26)
 * [[SiEPIC-Tools menu descriptions|SiEPIC-Tools-Menu-descriptions]]
 * [[KLayout and SiEPIC-Tools hotkeys|KLayout-SiEPIC-Tools-hotkeys]]
 * [[Common problems|Common-problems]]
