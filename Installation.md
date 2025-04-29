@@ -43,7 +43,7 @@ If you are interested in [contributing](Contributing), or getting more instance 
 
 - Download the package from GitHub as a ZIP file: https://github.com/SiEPIC/SiEPIC-Tools/archive/refs/heads/master.zip
 - Extract the zip file
-- copy the contents to the $HOME/.klayout/salt folder (Linux or Mac), or c: Username / KLayout / salt (windows)
+- copy the contents to the $HOME/.klayout/salt folder (Linux or Mac), or c: Username / KLayout / salt (windows). In the command line, the folder is: %userprofile%\KLayout\salt
 - restart KLayout
 
 
