@@ -3,7 +3,7 @@
 # Waveguides
 
 Waveguide types are defined within each PDK, specific to each technology, in a WAVEGUIDES.xml file.  Users may add additional waveguide types by creating a WAVEGUIDES_custom.xml file (all WAVEGUIDES_*.xml files are loaded).
-Examples of waveguide specification files: [WAVEGUIDES.xml for EBeam](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK/blob/master/klayout_dot_config/tech/EBeam/WAVEGUIDES.xml) and [WAVEGUIDES.xml for GSiP](https://github.com/lukasc-ubc/SiEPIC-Tools/blob/v0.3.19/klayout_dot_config/tech/GSiP/WAVEGUIDES.xml)
+Examples of waveguide specification files: [WAVEGUIDES.xml for EBeam](https://github.com/SiEPIC/SiEPIC_EBeam_PDK/blob/master/klayout/EBeam/WAVEGUIDES.xml) and [WAVEGUIDES.xml for GSiP](https://github.com/SiEPIC/SiEPIC-Tools/blob/master/klayout_dot_config/tech/GSiP/WAVEGUIDES.xml)
 
 
 ## Path to Waveguide
