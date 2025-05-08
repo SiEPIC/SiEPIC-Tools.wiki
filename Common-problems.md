@@ -36,3 +36,11 @@ You can safely ignore these errors. These are warnings that the MC_* variables h
 
 You can safely ignore these errors. 
 
+## Internal 'invalid expression' interconnect errors
+Internal warnings in the CML components can sometimes cause interconnect simulations to crash stating "_Invalid expressions found. Terminating simulations._" This can be overridden by navigating to **File**>**Options...**>**Prevent simulations from running with invalid expressions**. 
+
+<img src="https://github.com/user-attachments/assets/d6d1d0f1-cffa-47db-a84d-506896d7055e" alt="image" width="400">
+
+
+
+
