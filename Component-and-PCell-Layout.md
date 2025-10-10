@@ -126,4 +126,12 @@ from SiEPIC.utils.components import cell_to_component
 component = cell_to_component(cell = top_cell, ports=['T', 'B'])
 ```
 
+## Make pin
+If you are working in Python, at the PCell level, you can just add pins directly.
+
+```
+LayerPinRecN = ly.layer(TECHNOLOGY["PinRec")
+from SiEPIC.utils.layout import make_pin
+make_pin(cell, "opt1", [x, y], port_width, LayerPinRecN, 180)
+```
 
