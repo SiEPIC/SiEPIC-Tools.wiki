@@ -1,4 +1,4 @@
-This page describes the requirements for creating components that are recognized by SiEPIC-Tools, to enable the functionality of waveguide snapping, component snapping, verification, netlist extraction, and simulation.
+This page describes the requirements for creating components that are recognized by SiEPIC-Tools, to enable the functionality of waveguide snapping, component snapping, verification, netlist extraction, and simulation. There is also a menu item and Python function that automates this; see at the bottom.
 
 ## DevRec, PinRec
 
@@ -112,5 +112,18 @@ Units: input can be float for microns, or int for nm
   - Then specify on which sides the ports should appear
 
 
+## Make SiEPIC component from cell
+
+- Create a cell, in the hierarchy, put the geometries inside
+- Select the cell
+- Run the menu item
+<img width="682" height="272" alt="image" src="https://github.com/user-attachments/assets/4f89e3f9-4c22-4e7d-a01d-eebab05187d6" />
+
+In Python 
+
+```    
+from SiEPIC.utils.components import cell_to_component
+component = cell_to_component(cell = top_cell, ports=['T', 'B'])
+```
 
 
