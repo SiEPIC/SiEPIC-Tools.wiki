@@ -135,3 +135,13 @@ from SiEPIC.utils.layout import make_pin
 make_pin(cell, "opt1", [x, y], port_width, LayerPinRecN, 180)
 ```
 
+and add a DevRec layer
+
+```
+LayerDevRecN = ly.layer(TECHNOLOGY["DevRec")
+box = pya.Box(
+  pya.Point(x_min, y_min),
+  pya.Point(x_max, y_max),
+            )
+shapes(LayerDevRecN).insert(box)
+```
